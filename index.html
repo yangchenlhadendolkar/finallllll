@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SKILLBRIDGE - Home</title>
+    <link rel="stylesheet" href="lol.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background-image: url("image/Classroom-bhutan-768x512%20%281%29.png");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            padding: 30px;
+        }
+
+        nav {
+            position: fixed;
+            left: 0;
+            top: 0;
+            height: 100vh;
+            width: 200px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            padding: 40px 20px;
+            background: rgba(139,0,0,0.90);
+            box-shadow: 3px 0 15px rgba(0,0,0,0.4);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 14px;
+            border-radius: 7px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background: gold;
+            color: darkred;
+        }
+
+        main {
+            margin-left: 180px;
+            padding: 10px;
+        }
+
+        .welcome {
+            background: rgba(255,255,255,0.94);
+            padding: 60px 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+            margin-bottom: 30px;
+        }
+
+        /* HIGHLIGHTED FLOATING HEADER */
+        .welcome h1 {
+            color: #8b0000;
+            font-size: 40px;
+            margin-bottom: 20px;
+            display: inline-block;
+            background: linear-gradient(135deg, #ffd700, #fff1a8);
+            padding: 15px 25px;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(139,0,0,0.3);
+            animation: floatHeader 3s ease-in-out infinite;
+        }
+
+        /* FLOATING ANIMATION */
+        @keyframes floatHeader {
+            0%, 100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        .welcome h2 {
+            color: #b22222;
+            margin-bottom: 20px;
+        }
+
+        .welcome p {
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #b22222;
+            color: white;
+            padding: 13px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: darkred;
+        }
+
+        .about {
+            background: rgba(255,255,255,0.94);
+            padding: 35px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+        }
+
+        .about h2 {
+            color: #8b0000;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            color: white;
+            background: transparent;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                width: 120px;
+                padding: 25px 8px;
+                gap: 15px;
+            }
+
+            nav a {
+                font-size: 12px;
+                padding: 10px 5px;
+            }
+
+            main {
+                margin-left: 100px;
+                padding: 5px;
+            }
+
+            .welcome {
+                padding: 30px 15px;
+            }
+
+            .welcome h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="about us.html">ABOUT US</a>
+        <a href="contact.html">CONTACT US</a>
+        <a href="skills.html">SKILLS</a>
+        <a href="feedback.html">FEEDBACK</a>
+        <a href="register.html">REGISTER</a>
+    </nav>
+
+    <a href="owner.html" class="owner-side-button">OWNER</a>
+
+    <main>
+
+        <section class="welcome">
+            <h1>WELCOME TO SKILLBRIDGE (Bhutan Learning Hub)!</h1>
+
+            <h2>LEARN • TEACH • CREATE • GROW</h2>
+
+            <p>
+                Welcome to SKILLBRIDGE, a learning platform where students and teachers
+                can connect, share knowledge, develop new abilities and grow
+                together.
+            </p>
+
+            <p>
+                Join our learning community and start your journey today!
+            </p>
+
+            <a href="register.html" class="btn">JOIN US NOW</a>
+        </section>
+
+        <section class="about">
+            <p>
+                SKILLBRIDGE is a platform created to encourage learning and teaching
+                among Bhutanese students and teachers. Our goal is to create
+                a friendly environment where everyone can share knowledge,
+                discover opportunities and improve their learning experience.
+            </p>
+        </section>
+
+        <footer>
+            Kingdom of Bhutan<br>
+            @2026 SOW CODERS
+        </footer>
+
+    </main>
+
+</body>
+</html>

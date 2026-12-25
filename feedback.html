@@ -1,0 +1,335 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FEEDBACK - Bhutan</title>
+    <link rel="stylesheet" href="lol.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            background-image: url("image/Classroom-bhutan-768x512%20%281%29.png");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            padding: 20px;
+        }
+
+        /* LEFT NAVIGATION */
+        nav {
+            position: fixed;
+            left: 0;
+            top: 0;
+            height: 100vh;
+            width: 200px;
+
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+
+            padding: 40px 20px;
+            background: rgba(139,0,0,0.90);
+            box-shadow: 3px 0 15px rgba(0,0,0,0.4);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 14px;
+            border-radius: 7px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background: gold;
+            color: darkred;
+        }
+
+        /* FEEDBACK CONTAINER */
+        .container {
+            background: rgba(255,255,255,0.95);
+            padding: 35px;
+            width: 420px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+            margin-left: 180px;
+            text-align: center;
+        }
+
+        /* GOLDEN FLOATING HEADER */
+        h2 {
+            display: inline-block;
+            text-align: center;
+            margin-bottom: 25px;
+            color: #8b0000;
+            font-size: 26px;
+            background: linear-gradient(135deg, #ffd700, #fff1a8);
+            padding: 15px 20px;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(139,0,0,0.3);
+            animation: floatHeader 3s ease-in-out infinite;
+        }
+
+        /* FLOATING ANIMATION */
+        @keyframes floatHeader {
+            0%, 100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        .subtitle {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #555;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+            color: #333;
+            font-weight: bold;
+            text-align: left;
+        }
+
+        textarea, select {
+            width: 100%;
+            padding: 12px;
+            margin-top: 8px;
+            border: 1px solid #ccc;
+            border-radius: 7px;
+            outline: none;
+        }
+
+        textarea:focus, select:focus {
+            border-color: #d4a017;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        /* STAR RATING */
+        .stars {
+            display: flex;
+            flex-direction: row-reverse;
+            justify-content: flex-end;
+            gap: 5px;
+            margin-top: 10px;
+        }
+
+        .stars input {
+            display: none;
+        }
+
+        .stars label {
+            font-size: 30px;
+            color: #ccc;
+            cursor: pointer;
+            margin: 0;
+        }
+
+        .stars label:hover,
+        .stars label:hover ~ label,
+        .stars input:checked ~ label {
+            color: gold;
+        }
+
+        button {
+            width: 100%;
+            padding: 13px;
+            background: #b22222;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 20px;
+        }
+
+        button:hover {
+            background: #8b0000;
+        }
+
+        #message {
+            text-align: center;
+            margin-top: 15px;
+            font-size: 14px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 12px;
+            color: #777;
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media (max-width: 600px) {
+            nav {
+                width: 120px;
+                padding: 25px 8px;
+            }
+
+            nav a {
+                font-size: 12px;
+                padding: 10px 5px;
+            }
+
+            .container {
+                width: 300px;
+                margin-left: 110px;
+                padding: 20px;
+            }
+
+            h2 {
+                font-size: 21px;
+                padding: 12px 15px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- LEFT SIDE NAVIGATION -->
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="about us.html">ABOUT US</a>
+        <a href="contact.html">CONTACT US</a>
+        <a href="skills.html">SKILLS</a>
+        <a href="feedback.html">FEEDBACK</a>
+        <a href="register.html">REGISTER</a>
+    </nav>
+
+    <a href="owner.html" class="owner-side-button">OWNER</a>
+
+    <!-- ANONYMOUS FEEDBACK FORM -->
+    <div class="container">
+
+        <h2>SKILLBRIDGE (Bhutan Learning Hub)!</h2>
+
+        <p class="subtitle">
+            Your Opinion Matters To Us!
+        </p>
+
+        <form id="feedbackForm">
+
+            <label>How was your experience?</label>
+
+            <select required>
+                <option value="">Select your experience</option>
+                <option>Excellent</option>
+                <option>Good</option>
+                <option>Average</option>
+                <option>Poor</option>
+            </select>
+
+            <label>Rate Our Website</label>
+
+            <div class="stars">
+
+                <input type="radio" id="star5" name="rating" value="5" required>
+                <label for="star5">★</label>
+
+                <input type="radio" id="star4" name="rating" value="4">
+                <label for="star4">★</label>
+
+                <input type="radio" id="star3" name="rating" value="3">
+                <label for="star3">★</label>
+
+                <input type="radio" id="star2" name="rating" value="2">
+                <label for="star2">★</label>
+
+                <input type="radio" id="star1" name="rating" value="1">
+                <label for="star1">★</label>
+
+            </div>
+
+            <label>Your Feedback</label>
+
+            <textarea
+                placeholder="Write your feedback here..."
+                required></textarea>
+
+            <button type="submit">
+                Submit Feedback
+            </button>
+
+            <p id="message"></p>
+
+        </form>
+
+        <footer>
+            <div class="footer">
+                Kingdom of Bhutan
+                <br>
+                Anonymous Feedback System
+                <br>
+                @2026 SOW CODERS
+            </div>
+        </footer>
+
+    </div>
+
+    <script>
+        document.getElementById("feedbackForm")
+        .addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            let form = this;
+            let experience = form.querySelector("select").value;
+            let rating = form.querySelector('input[name="rating"]:checked');
+            let feedbackText = form.querySelector("textarea").value.trim();
+            let message = document.getElementById("message");
+
+            if (!rating || !feedbackText) {
+                message.style.color = "red";
+                message.innerText = "Please complete every feedback field.";
+                return;
+            }
+
+            let feedback = JSON.parse(localStorage.getItem("skillbridgeFeedback") || "[]");
+
+            feedback.unshift({
+                experience: experience,
+                rating: rating.value,
+                feedback: feedbackText,
+                submittedAt: new Date().toISOString()
+            });
+
+            localStorage.setItem("skillbridgeFeedback", JSON.stringify(feedback));
+
+            message.style.color = "green";
+            message.innerText =
+                "Thank you for your anonymous feedback! ";
+
+            form.reset();
+
+        });
+    </script>
+
+</body>
+</html>

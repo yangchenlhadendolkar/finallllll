@@ -1,0 +1,533 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SKILLS | SKILLBRIDGE</title>
+    <link rel="stylesheet" href="lol.css">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            background-image: url("image/Classroom-bhutan-768x512%20%281%29.png");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            padding: 25px;
+        }
+
+        /* NAVIGATION BAR */
+
+        nav {
+            position: fixed;
+            left: 0;
+            top: 0;
+            height: 100vh;
+            width: 200px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            padding: 40px 20px;
+            background: rgba(139,0,0,0.90);
+            box-shadow: 3px 0 15px rgba(0,0,0,0.4);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 14px;
+            border-radius: 7px;
+            transition: 0.3s;
+        }
+
+        nav a:hover,
+        nav a.active {
+            background: gold;
+            color: darkred;
+        }
+
+        /* MAIN CONTAINER */
+
+        .container {
+            background: rgba(255, 255, 255, 0.95);
+
+            width: 850px;
+            max-width: 100%;
+
+            margin: 0;
+            transform: translateX(100px);
+            padding: 30px;
+
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        /* MAIN HEADING */
+
+        h1 {
+            color: darkred;
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+
+        .subtitle {
+            color: #555;
+            font-size: 15px;
+            margin-bottom: 25px;
+        }
+
+        /* SECTION HEADINGS */
+
+        h2 {
+            color: darkred;
+            font-size: 23px;
+            margin: 30px 0 18px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid gold;
+        }
+
+        /* SKILLS GRID */
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        /* SKILL CARDS */
+
+        .skill-card {
+            background: #fff5e0;
+            padding: 20px 12px;
+            border-radius: 5px;
+            border-bottom: 4px solid darkred;
+            transition: 0.2s;
+            cursor: pointer;
+        }
+
+        .skill-card:hover {
+            background: #ffe8b0;
+        }
+
+        a.skill-card {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .icon {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .skill-card h3 {
+            color: darkred;
+            font-size: 16px;
+            margin-bottom: 8px;
+        }
+
+        .skill-card p {
+            color: #555;
+            font-size: 13px;
+            line-height: 1.5;
+        }
+
+        /* FOOTER */
+
+        .footer {
+            margin-top: 35px;
+            padding-top: 15px;
+            border-top: 1px solid #ccc;
+            color: #666;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        /* TABLET */
+
+        @media (max-width: 950px) {
+
+            .skills-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .container {
+                width: calc(100% - 220px);
+                padding: 20px;
+                transform: translateX(110px);
+            }
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 600px) {
+
+            body {
+                padding: 15px;
+                padding-top: 105px;
+                background-attachment: scroll;
+            }
+
+            nav {
+                width: 120px;
+                height: 100vh;
+                padding: 25px 8px;
+                gap: 15px;
+            }
+
+            nav a {
+                font-size: 12px;
+                padding: 10px 5px;
+            }
+
+            .container {
+                width: 100%;
+                margin: 0;
+                padding: 18px;
+                transform: none;
+            }
+
+            h1 {
+                font-size: 25px;
+            }
+
+            h2 {
+                font-size: 20px;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .skill-card {
+                padding: 18px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- LEFT NAVIGATION -->
+
+    <nav>
+
+        <a href="index.html">HOME</a>
+        <a href="about%20us.html">ABOUT US</a>
+        <a href="contact.html">CONTACT US</a>
+        <a href="skills.html" class="active">SKILLS</a>
+        <a href="feedback.html">FEEDBACK</a>
+        <a href="register.html">REGISTER</a>
+
+    </nav>
+
+    <a href="owner.html" class="owner-side-button">OWNER</a>
+
+
+    <!-- MAIN CONTENT -->
+
+    <div class="container">
+
+        <h1>SKILLBRIDGE (Bhutan Learning Hub)!</h1>
+
+        <p class="subtitle">
+            Discover, Learn and Develop New Skills!
+        </p>
+
+
+        <!-- CREATIVE SKILLS -->
+
+        <h2>🎨 Creative Skills</h2>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <div class="icon">🎸</div>
+                <h3>Music Instruments</h3>
+                <p>Learn guitar, piano, drums and traditional instruments.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">🎤</div>
+                <h3>Singing</h3>
+                <p>Develop your voice, rhythm and musical talent.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">🎨</div>
+                <h3>Drawing</h3>
+                <p>Learn sketching, painting and creative art.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">🎬</div>
+                <h3>Video Editing</h3>
+                <p>Create and edit amazing videos and short films.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">📸</div>
+                <h3>Photo Editing</h3>
+                <p>Improve photographs using editing techniques.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">📷</div>
+                <h3>Photography</h3>
+                <p>Learn camera skills, lighting and composition.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">💃</div>
+                <h3>Dancing</h3>
+                <p>Explore traditional and modern dance styles.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">✍️</div>
+                <h3>Creative Writing</h3>
+                <p>Write stories, poems and interesting articles.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">🧵</div>
+                <h3>Craft Making</h3>
+                <p>Create handmade decorations and useful objects.</p>
+            </div>
+
+        </div>
+
+
+        <!-- TECHNOLOGY SKILLS -->
+
+        <h2>💻 Technology Skills</h2>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <div class="icon">💻</div>
+                <h3>Coding</h3>
+                <p>Learn HTML, CSS, JavaScript, Python and more.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">🤖</div>
+                <h3>Artificial Intelligence</h3>
+                <p>Understand AI, robotics and smart technology.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">🌐</div>
+                <h3>Web Development</h3>
+                <p>Build websites and learn web design.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">🔒</div>
+                <h3>Cyber Safety</h3>
+                <p>Learn online privacy and internet security.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">🎮</div>
+                <h3>Game Development</h3>
+                <p>Explore game design and programming.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">📊</div>
+                <h3>Computer Skills</h3>
+                <p>Learn Microsoft Word, Excel and PowerPoint.</p>
+            </div>
+
+        </div>
+
+
+        <!-- BRAIN AND LEARNING SKILLS -->
+
+        <h2>🧠 Brain & Learning Skills</h2>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <div class="icon">🗣️</div>
+                <h3>Public Speaking</h3>
+                <p>Build confidence and communicate clearly.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">🌍</div>
+                <h3>Languages</h3>
+                <p>Learn English, Dzongkha and other languages.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">♟️</div>
+                <h3>Chess</h3>
+                <p>Improve strategic thinking and problem-solving.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">🧩</div>
+                <h3>Critical Thinking</h3>
+                <p>Develop logical thinking and decision-making.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">🧮</div>
+                <h3>Mathematics</h3>
+                <p>Improve calculations and logical reasoning.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">📚</div>
+                <h3>Reading</h3>
+                <p>Explore books and develop knowledge.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">🧠</div>
+                <h3>Memory Training</h3>
+                <p>Practice remembering information and details.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">💡</div>
+                <h3>Problem Solving</h3>
+                <p>Learn to find solutions to difficult problems.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">🤝</div>
+                <h3>Leadership</h3>
+                <p>Learn teamwork, responsibility and leadership.</p>
+            </div>
+
+        </div>
+
+
+        <!-- PRACTICAL LIFE SKILLS -->
+
+        <h2>🍳 Practical Life Skills</h2>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <div class="icon">🧁</div>
+                <h3>Baking</h3>
+                <p>Learn to bake cakes, cookies and bread.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">🍳</div>
+                <h3>Cooking</h3>
+                <p>Prepare delicious meals and healthy food.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">💰</div>
+                <h3>Money Management</h3>
+                <p>Learn saving, budgeting and financial literacy.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">🌱</div>
+                <h3>Gardening</h3>
+                <p>Learn planting, growing and caring for plants.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">⏰</div>
+                <h3>Time Management</h3>
+                <p>Organize your daily activities effectively.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">🩹</div>
+                <h3>First Aid Knowledge</h3>
+                <p>Understand basic first aid and emergency awareness.</p>
+            </div>
+
+        </div>
+
+        <!-- SPORTS AND COMPETITIONS -->
+
+        <h2>🏅 Sports & Competitions</h2>
+
+        <div class="skills-grid">
+
+            <a class="skill-card" href="https://bhutanolympiccommittee.org/#https://bhutanolympiccommittee.org/18th-national-school-games/" target="_blank" rel="noopener noreferrer" data-external>
+                <div class="icon">🏆</div>
+                <h3>18th National School Games</h3>
+                <p>Example: Bhutan Olympic Committee - 18th National School Games.</p>
+            </a>
+
+            <a class="skill-card" href="https://linktr.ee/encodebhutanbySOWCoders" target="_blank" rel="noopener noreferrer" data-external>
+                <div class="icon">🌐</div>
+                <h3>Encode Bhutan by SOW Coders</h3>
+                <p>Example: Visit the Encode Bhutan Linktree page.</p>
+            </a>
+
+            <a class="skill-card" href="https://www.localgrapher.com/photographers-bhutan/" target="_blank" rel="noopener noreferrer" data-external>
+                <div class="icon">📷</div>
+                <h3>Professional Photography in Bhutan</h3>
+                <p>Example: Find professional photographers in Bhutan with Localgrapher.</p>
+            </a>
+
+        </div>
+
+
+        <!-- FOOTER -->
+
+        <div class="footer">
+
+            Kingdom of Bhutan 🇧🇹
+
+            <br>
+
+            © 2026 SOW CODERS. All Rights Reserved.
+
+        </div>
+
+    </div>
+
+    <script>
+        document.querySelectorAll(".skill-card").forEach(function(card) {
+            if (card.hasAttribute("data-external")) {
+                return;
+            }
+
+            card.setAttribute("role", "link");
+            card.setAttribute("tabindex", "0");
+
+            card.addEventListener("click", function() {
+                window.location.href = "register.html";
+            });
+
+            card.addEventListener("keydown", function(event) {
+                if (event.key === "Enter" || event.key === " ") {
+                    event.preventDefault();
+                    window.location.href = "register.html";
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
+
+

@@ -1,0 +1,88 @@
+body {
+    font-size: 21px;
+
+    background-image: url("https://www.gobhutantours.com/dropping-out-of-school-in-laya-bhutan/");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+nav a {
+    font-size: 16px !important;
+}
+
+h1 {
+    font-size: 48px !important;
+}
+
+h2 {
+    font-size: 32px !important;
+}
+
+h3 {
+    font-size: 22px !important;
+}
+
+p,
+.subtitle,
+.welcome p,
+.about p,
+.contact-item a {
+    font-size: 20px !important;
+}
+
+.footer,
+footer {
+    font-size: 15px !important;
+}
+
+input,
+select,
+textarea,
+button,
+.btn,
+.back-btn {
+    font-size: 19px !important;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        font-size: 12px !important;
+    }
+
+    h1 {
+        font-size: 36px !important;
+    }
+
+    h2 {
+        font-size: 24px !important;
+    }
+
+    p,
+    .subtitle,
+    .welcome p,
+    .about p,
+    .contact-item a {
+        font-size: 18px !important;
+    }
+}
+
+.owner-side-button {
+    position: fixed;
+    right: 20px;
+    top: 20px;
+    z-index: 1000;
+    display: inline-block;
+    padding: 12px 18px;
+    background: #b22222;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.35);
+}
+
+.owner-side-button:hover {
+    background: darkred;
+    color: gold;
+}
